@@ -56,5 +56,5 @@ I also changed the provided fixed arrays as const, to make sure that they are st
 
 ## Conclusion
 
-The undertaking turned out to be much more difficult than initially thought, but I am happy that it is finally working now...
+The undertaking turned out to be __much more difficult than initially thought__, but I am __happy__ that it is finally __working now__...
 
