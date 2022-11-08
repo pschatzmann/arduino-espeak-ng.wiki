@@ -26,6 +26,23 @@ size   | file
    140 |lang/en
 550424 |phondata
  39062 |phonindex
- 55764 | phontab
+ 55764 |phontab
 
+The best place to store this constant information is in PROGMEM. I therefore created a new project https://github.com/pschatzmann/arduino-posix-fs with the goal to provide an API to __access the PROGMEM data with the regular file operations__. 
 
+Here is the syntax to make the data available as files:
+```
+  file_systems::FileSystemMemory fsm("/mem"); // File system data in PROGMEM
+  // setup min file system
+  fsm.add("/mem/data/phontab", espeak_ng_data_phontab,espeak_ng_data_phontab_len);
+  fsm.add("/mem/data/phonindex", espeak_ng_data_phonindex,espeak_ng_data_phonindex_len);
+  fsm.add("/mem/data/phondata", espeak_ng_data_phondata,espeak_ng_data_phondata_len);
+  fsm.add("/mem/data/intonations", espeak_ng_data_intonations,espeak_ng_data_intonations_len);
+  fsm.add("/mem/data/en_dict", espeak_ng_data_en_dict,espeak_ng_data_en_dict_len);
+  fsm.add("/mem/data/lang/en", espeak_ng_data_lang_gmw_en, espeak_ng_data_lang_gmw_en_len);
+```
+The espeak-ng application the accesses this information via regular file operations, and by the preferred way with mem_map() which provides a pointer to the data:
+```
+size_t result_size;
+uint8_t* mem_map("/mem/data/phontab", &result_size);
+```
