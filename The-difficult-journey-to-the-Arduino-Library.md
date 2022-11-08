@@ -51,7 +51,7 @@ uint8_t* mem_map("/mem/data/phontab", &result_size);
 ## Program Crashes
 
 I could identify the root cause of the crashes to the use of big data structures on the stack. So I needed to perform quite some optimizations that are activated with #define ESPEAK_STACK_HACK 1 in config.h
-The standard workaround was to __move the big data structures to the heap__.
+The standard workaround was to __move the big data structures from the stack to the heap__. 
 
 I also changed the provided fixed arrays as const, to make sure that they are stored in PROGMEM.
 
