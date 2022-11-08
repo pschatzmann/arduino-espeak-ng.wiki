@@ -54,5 +54,7 @@ The standard workaround was to __move the bid data structures to the heap__.
 
 I also changed the provided fixed arrays as const, to make sure that they are stored in PROGMEM.
 
-  
+## Conclusion
+
+The undertaking turned out to be much more difficult than initially thought, but I am happy that it is finally working now...
 
