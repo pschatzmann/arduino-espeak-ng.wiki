@@ -2,9 +2,9 @@ The first step to convert the espeak-ng project to an __Arduino library__ was qu
 
 The project was compiling now, but nothing was working yet. There were the following __major challenges__:
 
-- The project is reading and processing quite a few configuration files. 
-- For the audio output the project was using pcaudiolib.
-- Program crashes with memory errors
+- The project is reading and processing an undefined number of __configuration files__ with the C API. 
+- For the __audio output__ the project was using __pcaudiolib__.
+- The program was crashing with __memory errors__
 
 ## Handling The Audio Output
 
@@ -18,6 +18,7 @@ The relevant new methods are:
 ```
 
 ## Handling Configuration Files
+
 The ESP32 provides a __virtual file system__, so we can use the regular C file API together e.g. with an SD card. However I soon realized that the data is loaded into RAM and the data is just too big. Here is the minimum required data for the english language:
 
 size   | file
