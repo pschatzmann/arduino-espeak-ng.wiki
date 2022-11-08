@@ -5,3 +5,15 @@ The project was compiling now, but nothing was working yet. There were 2 major c
 - The project is reading and processing quite a few configuration files. 
 - For the audio output the project was using pcaudiolib.
 
+## Handling The Audio Output
+This was quite straight forward. All I needed to do was to provide some pcaudiolib implementation. As a first thought I planned to integrate the AudioTools library, but I did not like the idea of having this specific dependency. In the end I decided to provide an API which is based on __Arduino Streams__. We can register any Arduino Stream as output and can query the audio parameters:
+
+The relevant new methods are:
+```
+  audio_info espeak_info = espeak_get_audio_info();
+  espeak_set_audio_output(&stream);
+
+```
+
+## Handling Configuration Files
+
