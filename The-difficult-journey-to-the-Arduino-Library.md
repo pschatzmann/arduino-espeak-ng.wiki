@@ -17,4 +17,15 @@ The relevant new methods are:
 ```
 
 ## Handling Configuration Files
+The ESP32 provides a virtual file system, so we can use the regular C file API together e.g. with an SD card. However I soon realized that the data is loaded into RAM and the data is just too big
+
+size   | file
+-------|----------
+166916 |en_dict
+  2040 |intonations
+   140 |lang/en
+550424 |phondata
+ 39062 |phonindex
+ 55764 | phontab
+
 
