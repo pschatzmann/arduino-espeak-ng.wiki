@@ -19,7 +19,9 @@ The relevant new methods are:
 
 ## Handling Configuration Files
 
-The ESP32 provides a __virtual file system__, so we can use the regular C file API together e.g. with an SD card. However I soon realized that the data is loaded into RAM and it is just too big! Here is the minimum required data for the __english language__:
+The ESP32 provides a __virtual file system__, so we can use the regular C file API together e.g. with an SD card. However I soon realized that the data is loaded into RAM and it is just too big! 
+
+Here is the minimum required data for the __english language__:
 
 size   | file
 -------|----------
