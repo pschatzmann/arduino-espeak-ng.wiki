@@ -62,6 +62,8 @@ I also changed the provided fixed arrays as const, to make sure that they are st
 
 ESpeak provides a [Functional API](https://pschatzmann.github.io/arduino-espeak-ng/docs/html/speak__lib_8h.html), so I decided to add a simple [C++ API](https://pschatzmann.github.io/arduino-espeak-ng/docs/html/class_e_speak.html) on top of it.
 
+Here is the [Arduino Example](https://github.com/pschatzmann/arduino-espeak-ng/blob/main/examples/espeak-arduino/espeak-arduino.ino) that is using the C++ API.
+
 ## Conclusion
 
 The undertaking turned out to be __much more difficult than initially thought__, but I am __happy__ that it is finally __working now__...
