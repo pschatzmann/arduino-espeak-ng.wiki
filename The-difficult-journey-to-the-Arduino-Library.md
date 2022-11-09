@@ -58,6 +58,10 @@ The standard workaround was to __move the big data structures from the stack to 
 
 I also changed the provided fixed arrays as const, to make sure that they are stored in PROGMEM.
 
+## The API
+
+ESpeak provides a [Functional API](https://pschatzmann.github.io/arduino-espeak-ng/docs/html/speak__lib_8h.html), so I decided to add a simple [C++ API](https://pschatzmann.github.io/arduino-espeak-ng/docs/html/class_e_speak.html) on top of it.
+
 ## Conclusion
 
 The undertaking turned out to be __much more difficult than initially thought__, but I am __happy__ that it is finally __working now__...
