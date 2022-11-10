@@ -5,6 +5,7 @@ The project was compiling now, but nothing was working yet. There were the follo
 - The project is reading and processing an undefined number of __configuration files__ with the C API. 
 - For the __audio output__ the project was using __pcaudiolib__.
 - The program was crashing with __memory errors__
+- The C++ API was not producing any audio output
 
 ## Handling The Audio Output
 
@@ -63,7 +64,8 @@ I also changed the provided fixed arrays as const, to make sure that they are st
 
 ESpeak provides a [Functional API](https://pschatzmann.github.io/arduino-espeak-ng/docs/html/speak__lib_8h.html), so I decided to add a simple [C++ API](https://pschatzmann.github.io/arduino-espeak-ng/docs/html/class_e_speak.html) on top of it.
 
-Here is the [Arduino Example](https://github.com/pschatzmann/arduino-espeak-ng/blob/main/examples/espeak-arduino/espeak-arduino.ino) that is using the C++ API.
+Here is the [Arduino Example](https://github.com/pschatzmann/arduino-espeak-ng/blob/main/examples/espeak-arduino/espeak-arduino.ino) that is using the C++ API. Here I was running into some really strange issue: On the Desktop and on PlatformIO it was working as expected, but in Arduino it did not work. It was pretty nasty to resolve this issue and I needed to add plenty of println() statements to find which method was causing the issue. It turned out that the FindReplacementChars() method was running into an endless loop. I still don't know the root cause, but I added some additional break logic to prevent the issue.
+
 
 ## Conclusion
 
