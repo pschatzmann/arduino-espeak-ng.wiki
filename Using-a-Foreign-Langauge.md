@@ -21,6 +21,7 @@ void setup() {
 
   // setup espeak
   espeak.begin();
+  // Set voice
   espeak.setVoice("de");
 
   // setup output
