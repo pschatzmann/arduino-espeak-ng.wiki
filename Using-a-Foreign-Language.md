@@ -3,17 +3,15 @@ You just need to load the language dependent files and set the corresponding voi
 
 ```C++
 #include "AudioTools.h" // https://github.com/pschatzmann/arduino-audio-tools
-#include "AudioLibs/AudioKit.h" // https://github.com/pschatzmann/arduino-audiokit
 #include "FileSystems.h" // https://github.com/pschatzmann/arduino-posix-fs
 #include "espeak.h"
 
-AudioKitStream i2s; // or replace with AudioKitStream for AudioKit
+I2SStream i2s; // or replace with AudioKitStream for AudioKit
 const bool load_english = false;
 ESpeakPROGMEM espeak(i2s, load_english);
 
 void setup() {
   Serial.begin(115200);
-  // file_systems::FSLogger.begin(file_systems::FSInfo, Serial); 
 
   // add foreign language configuration file
   espeak.add("/mem/data/de_dict", espeak_ng_data_de_dict,espeak_ng_data_de_dict_len);
@@ -34,8 +32,7 @@ void setup() {
 }
 
 void loop() {
-  const char* msg = "Hallo Welt!";
-  espeak.say(msg);
+  espeak.say("Hallo Welt!");
   delay(5000);
 }
 ```
