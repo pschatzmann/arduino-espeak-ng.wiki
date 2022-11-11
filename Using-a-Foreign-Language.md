@@ -15,7 +15,7 @@ void setup() {
   Serial.begin(115200);
   // file_systems::FSLogger.begin(file_systems::FSInfo, Serial); 
 
-  // add foreign language
+  // add foreign language configuration file
   espeak.add("/mem/data/de_dict", espeak_ng_data_de_dict,espeak_ng_data_de_dict_len);
   espeak.add("/mem/data/lang/de", espeak_ng_data_lang_gmw_de, espeak_ng_data_lang_gmw_de_len);
 
@@ -40,4 +40,4 @@ void loop() {
 }
 ```
 
-Here is the [list of all language files](https://github.com/pschatzmann/arduino-espeak-ng/blob/main/src/espeak-ng-data.h) that are available.
+Here is the [list of all language configuration files](https://github.com/pschatzmann/arduino-espeak-ng/blob/main/src/espeak-ng-data.h) that are available.
