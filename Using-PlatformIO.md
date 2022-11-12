@@ -1,4 +1,4 @@
-Since the application uses a lot of PROGMEM, you need to set the partition scheme to "Huge APP".
+Since the application uses a lot of PROGMEM, you need to set the partition scheme to "Huge APP" is you use an ESP32.
 The following platformio.ini should work:
 
 ```
