@@ -13,7 +13,6 @@ framework = arduino
 lib_deps =
     https://github.com/pschatzmann/arduino-audio-tools
     https://github.com/pschatzmann/arduino-espeak-ng
-    https://github.com/pschatzmann/arduino-audio-tools
     https://github.com/pschatzmann/arduino-posix-fs
 build_flags = -DCORE_DEBUG_LEVEL=2 -Wno-unused-variable -Wno-unused-but-set-variable -Wno-unused-function -Wno-format-extra-args 
 monitor_speed = 115200
