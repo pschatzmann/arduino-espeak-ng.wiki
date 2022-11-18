@@ -1,4 +1,4 @@
-- [Using a Foreign Language and setting a Voice](https://github.com/pschatzmann/arduino-espeak-ng/wiki/Using-a-Foreign-Language)
+- [Using a Foreign Language and setting a Voice](https://github.com/pschatzmann/arduino-espeak-ng/wiki/Using-a-Foreign-Language-And-Voice-Options)
 - [Using PlatformIO](https://github.com/pschatzmann/arduino-espeak-ng/wiki/Using-PlatformIO)
 - [The difficult journey to the Arduino Library](https://github.com/pschatzmann/arduino-espeak-ng/wiki/The-difficult-journey-to-the-Arduino-Library)
 - [Supported Microcontrollers](https://github.com/pschatzmann/arduino-espeak-ng/wiki/Supported-Microcontrollers)
