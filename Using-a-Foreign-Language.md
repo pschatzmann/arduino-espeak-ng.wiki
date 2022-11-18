@@ -16,11 +16,13 @@ void setup() {
   // add foreign language configuration file
   espeak.add("/mem/data/de_dict", espeak_ng_data_de_dict,espeak_ng_data_de_dict_len);
   espeak.add("/mem/data/lang/de", espeak_ng_data_lang_gmw_de, espeak_ng_data_lang_gmw_de_len);
+  // add an optional voice
+  espeak.add("/mem/data/voices/!v/Alicia", espeak_ng_data_voices__v_Alicia, espeak_ng_data_voices__v_Alicia_len);
 
   // setup espeak
   espeak.begin();
-  // Set voice
-  espeak.setVoice("de");
+  // Set voice and voice option
+  espeak.setVoice("de+Alicia");
 
   // setup output
   audio_info espeak_info = espeak.audioInfo();
