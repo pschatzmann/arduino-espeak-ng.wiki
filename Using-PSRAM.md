@@ -5,5 +5,5 @@ Therfore I introduced the ESPEAK_HEAP_HACK option that you can activate in [ardu
 To use PSRAM you need to
 - set ESPEAK_HEAP_HACK 1
 - activating PRSAM in the Arduino Tools Menu
-- define the memory limit by calling heap_caps_malloc_extmem_enable(int limit); in the beginning of your Sketch: e.g. heap_caps_malloc_extmem_enable(256);
+- define the PSRAM memory limit by calling heap_caps_malloc_extmem_enable(int limit); in the beginning of your Sketch: e.g. heap_caps_malloc_extmem_enable(256);
  
