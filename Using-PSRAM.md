@@ -3,7 +3,7 @@ ESpeak-ng is statically allocating quite some big memory arrays. In fact, it use
 Therfore I introduced the ESPEAK_HEAP_HACK option that you can activate in [arduino/config-espk.h](https://github.com/pschatzmann/arduino-espeak-ng/blob/main/arduino/config-espk.h). 
 
 To use PSRAM you need to
-- setting ESPEAK_HEAP_HACK 1
+- set ESPEAK_HEAP_HACK 1
 - activating PRSAM in the Arduino Tools Menu
 - call heap_caps_malloc_extmem_enable(int limit); in the beginning of your Sketch: e.g. heap_caps_malloc_extmem_enable(256);
  
